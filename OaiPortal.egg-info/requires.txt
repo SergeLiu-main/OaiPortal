@@ -1,7 +1,0 @@
-
-[dev]
-pytest>=8.0.0
-black>=24.0.0
-
-[full]
-openai>=3.74.1
