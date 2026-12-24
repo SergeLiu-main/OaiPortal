@@ -5,3 +5,6 @@
 *.pre.py
 *.exe
 *.o
+*plan*
+*.test.*
+*venv*

@@ -5,13 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 requires-python = ">= 3.12"
 name = "OaiPortal"
-version = "0.0.0"
+version = "0.0.0a1"
 description = "A self-using client of openai-like api and provides a range of tools for custom instance."
-
-dependencies = [
-    "openai>=3.19.2",
-    "httpx"
-]
 
 authors = [
     {"name" = "Serge Liu", "email" = "sergewithteto@gmail.com"}
@@ -24,6 +19,9 @@ readme = "README.md"
 dev = [
     "pytest>=8.0.0",
     "black>=24.0.0"
+]
+full = [
+    "openai>=3.74.1"
 ]
 
 [tool.pytest.ini_options]

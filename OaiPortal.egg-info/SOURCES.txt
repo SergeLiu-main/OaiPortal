@@ -5,3 +5,8 @@ OaiPortal.egg-info/SOURCES.txt
 OaiPortal.egg-info/dependency_links.txt
 OaiPortal.egg-info/requires.txt
 OaiPortal.egg-info/top_level.txt
+scr/log_info.py
+scr/network/__init__.py
+scr/openai_utils/__init__.py
+scr/type/__init__.py
+scr/utils/__init__.py
