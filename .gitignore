@@ -1,0 +1,12 @@
+*pycache*
+*.buildfile
+*.prev
+*.pre.md
+*.pre.py
+*.exe
+*.o
+*.test.*
+*venv*
+
+plan.md
+*egg-info
