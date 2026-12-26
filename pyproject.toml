@@ -31,3 +31,6 @@ testpaths = "tests"
 [tool.black]
 line-length = 108
 target-version = ["py312"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

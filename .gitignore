@@ -8,5 +8,9 @@
 *.test.*
 *venv*
 
-plan.md
 *egg-info
+.vscode
+
+explain.md
+.tmp
+*.tmp*
