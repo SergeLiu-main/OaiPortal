@@ -10,7 +10,11 @@
 
 *egg-info
 .vscode
+token
 
 explain.md
 .tmp
 *.tmp*
+
+*python*
+*lock*
