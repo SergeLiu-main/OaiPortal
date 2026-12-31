@@ -38,9 +38,16 @@ class LogLevel(IntEnum):
     INFO=1
     WARN=2
     ERROR=3
+    def __str__(self) -> str:
+        match self.value:
+            case 0: return "DEBUG"
+            case 1: return "INFO"
+            case 2: return "WARN"
+            case 3: return "ERROR"
 
 class LogTime(Time):
-    pass
+    def __str__(self) -> str:
+        return f"{self.Y}.{self.M}.{self.D} {self.h}:{self.m}:{self.s}"
 
 def log_time(*nums: int) -> LogTime:
     if len(nums) != 6:
@@ -68,7 +75,7 @@ def instant_msg(msgs: list[str])->list[LogMsg]:
 class Log(TypedDict):
     lev: LogLevel
     msg: LogMsg
-    annex: BaseError|None
+    annex: BaseError|Exception|None
 
 if __name__ == "__main__":
     def test():
